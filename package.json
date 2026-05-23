@@ -1,0 +1,10 @@
+{
+  "name": "searxng-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Local MCP server that exposes a SearXNG web_search tool",
+  "bin": {
+    "searxng-mcp": "./index.js"
+  }
+}
